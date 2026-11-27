@@ -1,0 +1,13 @@
+{
+  "name": "olfacto",
+  "version": "1.0.0",
+  "description": "OLFACTO — искусство ароматов",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^4.19.2"
+  }
+}
